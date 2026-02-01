@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stalnik — System Identity</title>
+  <meta name="description" content="Stalnik is a structured, integrity-driven project and knowledge management system." />
+
+  <!-- Fonts: Rajdhani (display) + Source Code Pro (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Source+Code+Pro:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ─── NAVIGATION ──────────────────────────────────────────── -->
+<nav class="nav" role="navigation" aria-label="Main navigation">
+  <a href="index.html" class="nav__logo">
+    <img src="images/logo-stalnik.svg" alt="Stalnik" width="32" height="32" />
+    <span class="nav__logo-text">Stalnik</span>
+  </a>
+
+  <button class="hamburger" aria-expanded="false" aria-controls="nav-drawer" aria-label="Toggle navigation menu">
+    <span class="hamburger__line"></span>
+    <span class="hamburger__line"></span>
+    <span class="hamburger__line"></span>
+  </button>
+</nav>
+
+<!-- Overlay backdrop -->
+<div class="nav__overlay" id="nav-overlay"></div>
+
+<!-- Drawer menu -->
+<aside class="nav__drawer" id="nav-drawer" role="dialog" aria-label="Navigation menu">
+  <ul class="nav__menu">
+    <li><a href="index.html"      class="nav__link" data-page="index.html">      <span class="nav__link-dot"></span> Home</a></li>
+    <li><a href="staldb.html"     class="nav__link" data-page="staldb.html">     <span class="nav__link-dot"></span> StalDB</a></li>
+    <li><a href="stalfront.html"  class="nav__link" data-page="stalfront.html">  <span class="nav__link-dot"></span> StalFront</a></li>
+    <li><a href="stalassist.html" class="nav__link" data-page="stalassist.html"> <span class="nav__link-dot"></span> StalAssist</a></li>
+    <li><a href="stalpr.html"     class="nav__link" data-page="stalpr.html">     <span class="nav__link-dot"></span> StalPR</a></li>
+    <li><a href="stalarc.html"    class="nav__link" data-page="stalarc.html">    <span class="nav__link-dot"></span> StalArc</a></li>
+    <li><a href="stalore.html"    class="nav__link" data-page="stalore.html">    <span class="nav__link-dot"></span> StalRE</a></li>
+  </ul>
+</aside>
+
+<!-- ─── HERO ────────────────────────────────────────────────── -->
+<header class="hero">
+  <!-- Geometric grid background -->
+  <div class="hero__grid" aria-hidden="true"></div>
+  <!-- Glow orb -->
+  <div class="hero__orb" aria-hidden="true"></div>
+
+  <div class="hero__logo-wrap">
+    <img src="images/logo-stalnik.svg" alt="Stalnik system logo" width="96" height="96"
+         class="anim-fade-up" style="animation-delay:.05s" />
+  </div>
+
+  <p class="hero__eyebrow">Project &amp; Knowledge Management</p>
+
+  <h1 class="hero__title">Stalnik</h1>
+
+  <div class="hero__line" aria-hidden="true"></div>
+
+  <p class="hero__subtitle">
+    A structured, integrity-driven system composed of disciplined domains — each responsible for a precise stage in a reliable workflow. Built for engineers who demand consistency, clarity, and long-term dependability.
+  </p>
+</header>
+
+<!-- ─── DOMAINS GRID ────────────────────────────────────────── -->
+<section class="domains section" aria-labelledby="domains-heading">
+  <div class="container">
+    <div class="domains__header">
+      <h4 id="domains-heading">System Domains</h4>
+      <h2>The Architecture of Stalnik</h2>
+    </div>
+
+    <div class="domains__grid">
+
+      <!-- StalDB -->
+      <a href="staldb.html" class="domain-card" style="--card-accent: var(--clr-domain-staldb);" data-delay="0">
+        <span class="domain-card__id">DOM-01</span>
+        <span class="domain-card__name">StalDB</span>
+        <p class="domain-card__desc">The persistent data layer. Stores, indexes, and retrieves all structured knowledge with full integrity guarantees.</p>
+        <svg class="domain-card__arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 10h12M12 6l4 4-4 4"/></svg>
+      </a>
+
+      <!-- StalFront -->
+      <a href="stalfront.html" class="domain-card" style="--card-accent: var(--clr-domain-stalfront);" data-delay="60">
+        <span class="domain-card__id">DOM-02</span>
+        <span class="domain-card__name">StalFront</span>
+        <p class="domain-card__desc">The user-facing interface layer. Renders system state into clean, navigable, and responsive views for all operators.</p>
+        <svg class="domain-card__arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 10h12M12 6l4 4-4 4"/></svg>
+      </a>
+
+      <!-- StalAssist -->
+      <a href="stalassist.html" class="domain-card" style="--card-accent: var(--clr-domain-stalassist);" data-delay="120">
+        <span class="domain-card__id">DOM-03</span>
+        <span class="domain-card__name">StalAssist</span>
+        <p class="domain-card__desc">The intelligence layer. Provides contextual analysis, automated suggestions, and guided decision-making within the system.</p>
+        <svg class="domain-card__arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 10h12M12 6l4 4-4 4"/></svg>
+      </a>
+
+      <!-- StalPR -->
+      <a href="stalpr.html" class="domain-card" style="--card-accent: var(--clr-domain-stalpr);" data-delay="180">
+        <span class="domain-card__id">DOM-04</span>
+        <span class="domain-card__name">StalPR</span>
+        <p class="domain-card__desc">The review and merge pipeline. Governs all change proposals, enforcing structured review before integration into the system.</p>
+        <svg class="domain-card__arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 10h12M12 6l4 4-4 4"/></svg>
+      </a>
+
+      <!-- StalArc -->
+      <a href="stalarc.html" class="domain-card" style="--card-accent: var(--clr-domain-stalarc);" data-delay="240">
+        <span class="domain-card__id">DOM-05</span>
+        <span class="domain-card__name">StalArc</span>
+        <p class="domain-card__desc">The architectural registry. Documents system blueprints, component contracts, and structural decisions across all layers.</p>
+        <svg class="domain-card__arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 10h12M12 6l4 4-4 4"/></svg>
+      </a>
+
+      <!-- StalRE -->
+      <a href="stalore.html" class="domain-card" style="--card-accent: var(--clr-domain-stalore);" data-delay="300">
+        <span class="domain-card__id">DOM-06</span>
+        <span class="domain-card__name">StalRE</span>
+        <p class="domain-card__desc">The real-time execution engine. Orchestrates live processes, monitors system state, and ensures operational continuity.</p>
+        <svg class="domain-card__arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 10h12M12 6l4 4-4 4"/></svg>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- ─── PHILOSOPHY ──────────────────────────────────────────── -->
+<section class="philosophy section" aria-labelledby="philosophy-heading">
+  <div class="container">
+    <div class="philosophy__inner">
+
+      <!-- Left: nested rings visual -->
+      <div class="philosophy__visual" data-delay="0">
+        <div class="ring"></div>
+        <div class="ring"></div>
+        <div class="ring"></div>
+        <div class="ring"></div>
+      </div>
+
+      <!-- Right: content -->
+      <div class="philosophy__content" data-delay="100">
+        <h4 id="philosophy-heading">Foundation</h4>
+        <h2>Built on Discipline,<br/>Designed for Longevity</h2>
+        <p>
+          Stalnik is not a collection of tools. It is a system — a deliberately composed set of domains working in concert to produce reliable, auditable outcomes. Every component earns its place through a single criterion: does it reinforce integrity?
+        </p>
+
+        <div class="principles">
+          <div class="principle">
+            <span class="principle__num">01</span>
+            <p class="principle__text">Every piece of state is owned by exactly one domain. No ambiguity, no duplication.</p>
+          </div>
+          <div class="principle">
+            <span class="principle__num">02</span>
+            <p class="principle__text">Changes flow through structured review before they touch production. Always.</p>
+          </div>
+          <div class="principle">
+            <span class="principle__num">03</span>
+            <p class="principle__text">The system is observable at every layer. Opacity is a design failure.</p>
+          </div>
+          <div class="principle">
+            <span class="principle__num">04</span>
+            <p class="principle__text">Long-term coherence takes priority over short-term convenience.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ─── FOOTER ───────────────────────────────────────────────── -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__inner">
+      <span class="footer__brand">Stalnik</span>
+      <span class="footer__copy">&copy; 2025 Stalnik System. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StalPR — Stalnik Domain</title>
+  <meta name="description" content="The structured review and merge pipeline that governs all change proposals, enforcing disciplined review processes before any modification is integrated into the system." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Source+Code+Pro:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <style>
+    /* Domain-scoped accent overrides — single source of truth per page */
+    :root {
+      --clr-accent:     #ffa726;
+      --clr-accent-dim: color-mix(in srgb, #ffa726 60%, #0a0e1a);
+      --clr-accent-glow: color-mix(in srgb, #ffa726 18%, transparent);
+    }
+    .domain-hero__orb {
+      background: radial-gradient(circle, var(--clr-accent-glow) 0%, transparent 70%);
+    }
+    .btn-domain {
+      color: var(--clr-accent);
+      border-color: var(--clr-accent);
+    }
+    .btn-domain:hover {
+      background: var(--clr-accent-glow);
+      box-shadow: 0 0 24px var(--clr-accent-glow);
+    }
+    .domain-detail__name { color: var(--clr-accent); }
+    .domain-hero__line { background: var(--clr-accent); }
+  </style>
+</head>
+<body>
+
+<!-- ─── NAVIGATION ──────────────────────────────────────── -->
+<nav class="nav" role="navigation" aria-label="Main navigation">
+  <a href="index.html" class="nav__logo">
+    <img src="images/logo-stalnik.svg" alt="Stalnik" width="32" height="32" />
+    <span class="nav__logo-text">Stalnik</span>
+  </a>
+  <button class="hamburger" aria-expanded="false" aria-controls="nav-drawer" aria-label="Toggle navigation menu">
+    <span class="hamburger__line"></span>
+    <span class="hamburger__line"></span>
+    <span class="hamburger__line"></span>
+  </button>
+</nav>
+<div class="nav__overlay" id="nav-overlay"></div>
+<aside class="nav__drawer" id="nav-drawer" role="dialog" aria-label="Navigation menu">
+  <ul class="nav__menu">
+    <li><a href="index.html"      class="nav__link" data-page="index.html">      <span class="nav__link-dot"></span> Home</a></li>
+    <li><a href="staldb.html"     class="nav__link" data-page="staldb.html">     <span class="nav__link-dot"></span> StalDB</a></li>
+    <li><a href="stalfront.html"  class="nav__link" data-page="stalfront.html">  <span class="nav__link-dot"></span> StalFront</a></li>
+    <li><a href="stalassist.html" class="nav__link" data-page="stalassist.html"> <span class="nav__link-dot"></span> StalAssist</a></li>
+    <li><a href="stalpr.html"     class="nav__link" data-page="stalpr.html">     <span class="nav__link-dot"></span> StalPR</a></li>
+    <li><a href="stalarc.html"    class="nav__link" data-page="stalarc.html">    <span class="nav__link-dot"></span> StalArc</a></li>
+    <li><a href="stalore.html"    class="nav__link" data-page="stalore.html">    <span class="nav__link-dot"></span> StalRE</a></li>
+  </ul>
+</aside>
+
+<!-- ─── DOMAIN HERO ─────────────────────────────────────── -->
+<header class="domain-hero">
+  <div class="domain-hero__grid" aria-hidden="true"></div>
+  <div class="domain-hero__orb" aria-hidden="true"></div>
+
+  <div class="domain-hero__logo-wrap">
+    <img src="images/logo-stalpr.svg" alt="StalPR logo" width="80" height="80"
+         class="anim-fade-up" style="animation-delay:.05s" />
+  </div>
+
+  <p class="domain-hero__eyebrow">Stalnik Domain · DOM-04</p>
+  <h1 class="domain-hero__title">StalPR</h1>
+  <div class="domain-hero__line" aria-hidden="true"></div>
+  <p class="domain-hero__desc">The structured review and merge pipeline that governs all change proposals, enforcing disciplined review processes before any modification is integrated into the system.</p>
+
+  <a href="index.html" class="back-link">
+    <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M10 7H4M6 4l-3 3 3 3"/></svg>
+    Back to Stalnik
+  </a>
+</header>
+
+<!-- ─── DOMAIN DETAIL ───────────────────────────────────── -->
+<section class="domain-detail section--tight">
+  <div class="container">
+    <div class="domain-detail__card" data-delay="0">
+      <div class="domain-detail__row">
+        <div class="domain-detail__logo-box">
+          <img src="images/logo-stalpr.svg" alt="StalPR logo" width="52" height="52" />
+        </div>
+        <div class="domain-detail__info">
+          <p class="domain-detail__label">Domain Definition</p>
+          <h2 class="domain-detail__name">StalPR</h2>
+          <p class="domain-detail__definition">StalPR is the gatekeeper of Stalnik. Every change to system state — whether a new record, a structural update, or a process modification — must pass through StalPR before it takes effect. It enforces review stages, tracks approvals, maintains history, and ensures that nothing reaches production without proper scrutiny. StalPR is where velocity meets discipline: it is designed to be fast and frictionless for well-formed proposals, and deliberately resistant to shortcuts that could compromise integrity.</p>
+        </div>
+      </div>
+
+      <a href="https://example.com" class="btn-domain" target="_blank" rel="noopener noreferrer">
+        Open StalPR
+        <svg class="btn-domain__arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── FOOTER ───────────────────────────────────────────── -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__inner">
+      <span class="footer__brand">Stalnik</span>
+      <span class="footer__copy">&copy; 2025 Stalnik System. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
